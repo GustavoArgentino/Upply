@@ -1,0 +1,12 @@
+﻿.env
+.keys/
+reference/
+**/target/
+web/node_modules/
+web/dist/
+web/*.tsbuildinfo
+*.log
+logs/
+.run-pids
+imagens/
+*.zip

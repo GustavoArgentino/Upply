@@ -1,0 +1,35 @@
+server:
+  port: 8080
+  address: 127.0.0.1
+  tomcat:
+    max-swallow-size: 256KB
+    max-http-form-post-size: 256KB
+spring:
+  application:
+    name: upply-bff
+upply:
+  internal-api-key: ${INTERNAL_API_KEY:}
+  cookie-secure: ${COOKIE_SECURE:false}
+  # true so atras do Caddy na mesma maquina: usa o X-Forwarded-For do proxy (loopback) como IP do cliente.
+  trust-proxy: ${TRUST_PROXY:false}
+  dev-login:
+    enabled: ${DEV_LOGIN_ENABLED:false}
+  allowed-origins: ${ALLOWED_ORIGINS:http://localhost:5173,http://127.0.0.1:5173,http://localhost:8080}
+  rate:
+    write-per-minute: 120
+    auth-per-minute: 60
+  frontend-url: ${FRONTEND_URL:/}
+  google:
+    client-id: ${GOOGLE_CLIENT_ID:}
+    client-secret: ${GOOGLE_CLIENT_SECRET:}
+    redirect-uri: ${GOOGLE_REDIRECT_URI:http://localhost:5173/api/auth/google/callback}
+  jwt:
+    public-key-path: ${JWT_PUBLIC_KEY_PATH:.keys/jwt-public.pem}
+    private-key-path: ${JWT_PRIVATE_KEY_PATH:.keys/jwt-private.pem}
+    ttl-minutes: 60
+  services:
+    core: http://127.0.0.1:8081
+    ai: http://127.0.0.1:8082
+    opportunities: http://127.0.0.1:8083
+management:
+  endpoints.web.exposure.include: health

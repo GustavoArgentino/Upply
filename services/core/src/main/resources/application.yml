@@ -1,0 +1,25 @@
+server:
+  port: 8081
+  address: 127.0.0.1
+
+spring:
+  application:
+    name: upply-core
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5433/upply}
+    username: ${DB_USER:upply}
+    password: ${DB_PASSWORD:}
+  flyway:
+    schemas: core
+    default-schema: core
+    create-schemas: true
+
+upply:
+  progress:
+    max-events: ${PROGRESS_MAX_EVENTS:5000}
+  internal-api-key: ${INTERNAL_API_KEY:}
+  jwt:
+    public-key-path: ${JWT_PUBLIC_KEY_PATH:.keys/jwt-public.pem}
+
+management:
+  endpoints.web.exposure.include: health

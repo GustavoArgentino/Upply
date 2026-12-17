@@ -1,0 +1,150 @@
+{
+ "status": "OK",
+ "request_id": "c64a4d13-ddf2-4442-91ea-921b642649d5",
+ "parameters": {
+  "query": "jovem aprendiz Sao Paulo",
+  "num_pages": 1,
+  "country": "br",
+  "language": "pt"
+ },
+ "data": {
+  "jobs": [
+   {
+    "job_id": "RFBtZkRPV201TmREQUR4NkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVFZHV1hsMk9YWXRSRGxqU2xsMFJFaEpSVlJvVFhoWFdUUlpSVlp2VFdOUlZ6WnJObmxwZGpSaU9GRlpXVWh6Vmtkblgwd3RTRU5rU1hKbFgyaDZVM1JMZFZaNFNFOWlVVzAyWVZOTU5GcDZTMEptTFhCQ04waHFaa2RNTFVVNWIzWTFOMnBqV0hkSFpXTlFlbWQzU25WelRUbEZaMGN5UjFreGRtMDRTa3RtU0ZvNVpFZ1NGekJmUkhaaGNWQjVURWsyY1RWT2IxQmZOMHR6ZVZGWkdpSkJTRTR3UlRkSWRXaGxSMnAwUWkxVmIwRklVbUZ2YkhWUWVqVnVaMWx1VFRGQg",
+    "job_title": "022879-jovem Aprendiz-ernst Young-sao Paulo-sp",
+    "employer_name": "ESPRO",
+    "employer_logo": null,
+    "employer_website": null,
+    "job_publisher": "Trabajo.org",
+    "job_employment_type": "Tempo integral",
+    "job_employment_types": [
+     "FULLTIME"
+    ],
+    "job_apply_link": "https://br.trabajo.org/emprego-1215-a0dc6ebfab8d22d10e20f823d4228d67",
+    "job_apply_is_direct": false,
+    "apply_options": [
+     {
+      "apply_link": "https://br.trabajo.org/emprego-1215-a0dc6ebfab8d22d10e20f823d4228d67",
+      "is_direct": false,
+      "publisher": "Trabajo.org"
+     }
+    ],
+    "job_description": "Descrição da vaga: Ei você aí Temos uma oportunidade de Jovem Aprendiz pra você\nQue tal trabalhar inovando criando e acumulando experiência para ser um ótimo profissional no futuro\nTenha registro em Carteira de Trabalho Profissional garantia de benefícios como férias e décimo terceiro salário e ainda participe de treinamentos para aprimorar seu conhecimento\nGrade Horária: Segunda-feira das 0900 at",
+    "job_is_remote": false,
+    "job_posted_at": "há 17 horas",
+    "job_posted_at_timestamp": null,
+    "job_posted_at_datetime_utc": null,
+    "job_location": "São Paulo, SP",
+    "job_city": "São Paulo",
+    "job_state": "São Paulo",
+    "job_country": "BR",
+    "job_latitude": -23.555771399999998,
+    "job_longitude": -46.6395571,
+    "job_benefits": null,
+    "job_benefits_strings": null,
+    "job_google_link": "https://www.google.com/search?q=jobs&gl=br&hl=pt&udm=8#vhid=vt%3D20/docid%3DDPmfDOWm5NdDADx6AAAAAA%3D%3D&vssid=jobs-detail-viewer",
+    "job_salary": null,
+    "job_salary_string": null,
+    "job_min_salary": null,
+    "job_max_salary": null,
+    "job_salary_period": null,
+    "job_highlights": {},
+    "job_onet_soc": null,
+    "job_onet_job_zone": null,
+    "employer_reviews": null,
+    "job_uid": "DPmfDOWm5NdDADx6AAAAAA=="
+   },
+   {
+    "job_id": "OVlvVWtKNUVkNzc4cFQ1ekFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV000ZDBNMFpYWlpiV0V4TTJSTVNYUlZVRGRyTWxoR2IzcFdkRmx6TlZZeE5FOUROV3gzVVVreWNVUTBaVzlYZURRMWFqSndSR1pzVEMxR2VXTXhaVVowYm5CbFpYTTBWazkxYkU5SWVFMVJYek52UmpWelVrSlBRMGxoVW14TWRqSXpRMFJtZWtwdFpuaHRiVzFQVFZrMGRFWlJURU5ZUTFOalpVcHpaRGRxVDJOcFVETVNGekJmUkhaaGNWQjVURWsyY1RWT2IxQmZOMHR6ZVZGWkdpSkJTRTR3UlRkR09UWTNMUzB5T0c4MmRUUTFSSEZ4TjNGeVMyNWZVWFZXYW5GMw",
+    "job_title": "PROGRAMA JOVEM APRENDIZ | ESTADO DE SAO PAULO",
+    "employer_name": "Localiza&Co",
+    "employer_logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://localizaco.com&size=128",
+    "employer_website": "https://www.localizaco.com",
+    "job_publisher": "(Localiza.gupy.io). - Gupy",
+    "job_employment_type": "Tempo integral",
+    "job_employment_types": [
+     "FULLTIME"
+    ],
+    "job_apply_link": "https://localiza.gupy.io/jobs/12634957?jobBoardSource=gupy_public_page",
+    "job_apply_is_direct": false,
+    "apply_options": [
+     {
+      "apply_link": "https://localiza.gupy.io/jobs/12634957?jobBoardSource=gupy_public_page",
+      "is_direct": false,
+      "publisher": "(Localiza.gupy.io). - Gupy"
+     }
+    ],
+    "job_description": "Descrição da vaga\n\nJovem Aprendiz Corporativo\n\nSobre a empresa\n\nFaça parte de uma empresa que valoriza o desenvolvimento profissional e oferece oportunidades de aprendizado em ambiente corporativo. Por meio do programa de aprendizagem, você terá contato com rotinas administrativas, ferramentas corporativas e atividades práticas que contribuirão para sua formação profissional.\n\nAqui, você poderá de",
+    "job_is_remote": false,
+    "job_posted_at": null,
+    "job_posted_at_timestamp": null,
+    "job_posted_at_datetime_utc": null,
+    "job_location": "São Paulo, SP",
+    "job_city": "São Paulo",
+    "job_state": "São Paulo",
+    "job_country": "BR",
+    "job_latitude": -23.555771399999998,
+    "job_longitude": -46.6395571,
+    "job_benefits": null,
+    "job_benefits_strings": null,
+    "job_google_link": "https://www.google.com/search?q=jobs&gl=br&hl=pt&udm=8#vhid=vt%3D20/docid%3D9YoUkJ5Ed778pT5zAAAAAA%3D%3D&vssid=jobs-detail-viewer",
+    "job_salary": null,
+    "job_salary_string": null,
+    "job_min_salary": null,
+    "job_max_salary": null,
+    "job_salary_period": null,
+    "job_highlights": {},
+    "job_onet_soc": null,
+    "job_onet_job_zone": null,
+    "employer_reviews": null,
+    "job_uid": "9YoUkJ5Ed778pT5zAAAAAA=="
+   },
+   {
+    "job_id": "UkROS3VmelpOQTVfSm1TZkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbmMzZFdwUVMwZDFTa1ZSYnpoTE0wUkZRMlpYYkVnMmVsOUtkbVF0Y0cxd01qbEhRV2w0VVV4Qk1XbDBjVTl3TFY5eldsYzJiSFIxTFZSV1oyODJNalZzY21ack5uTkRVMWh4ZERGcVgxQkRTR3B0YUdsRllVZGpMVkZZWDFoc1VVSlNhRmR5TWxNNGJFVjNlbXhET1VScGJGOU5UMWxDVFZGc1NEWjFUWFI2TkRocGNVNFNGekJmUkhaaGNWQjVURWsyY1RWT2IxQmZOMHR6ZVZGWkdpSkJTRTR3UlRkRlZGYzJZamwwTVc1WVJFd3hRVXh4VWtNeWJHWnNSMmhCVjNwMw",
+    "job_title": "EDITAL 888/2026 - JOVEM APRENDIZ (SEDE ADMINISTRATIVA -  BAIRRO LIBERDADE) - SÃO PAULO - ERRATA",
+    "employer_name": "CEJAM",
+    "employer_logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://cejam.pandape.com.br&size=128",
+    "employer_website": null,
+    "job_publisher": "CEJAM - Trabalhe Conosco - Pandapé",
+    "job_employment_type": "Tempo integral",
+    "job_employment_types": [
+     "FULLTIME"
+    ],
+    "job_apply_link": "https://cejam.pandape.com.br/Detail/3642072",
+    "job_apply_is_direct": false,
+    "apply_options": [
+     {
+      "apply_link": "https://cejam.pandape.com.br/Detail/3642072",
+      "is_direct": false,
+      "publisher": "CEJAM - Trabalhe Conosco - Pandapé"
+     }
+    ],
+    "job_description": "Para atuar nos serviços de saúde e compor o quadro de profissionais para atendimento na Sede Administrativa CEJAM. Este processo seletivo objetiva preencher vaga e banco de talentos para futuras oportunidades.\nDESCRIÇÃO DAS ATIVIDADES: Auxiliar na organização do ambiente de trabalho; Atender a telefonemas e anotar recados; Auxiliar no atendimento ao cliente esclarecendo dúvidas e no direcionamento",
+    "job_is_remote": false,
+    "job_posted_at": null,
+    "job_posted_at_timestamp": null,
+    "job_posted_at_datetime_utc": null,
+    "job_location": "São Paulo, SP",
+    "job_city": "São Paulo",
+    "job_state": "São Paulo",
+    "job_country": "BR",
+    "job_latitude": -23.555771399999998,
+    "job_longitude": -46.6395571,
+    "job_benefits": null,
+    "job_benefits_strings": null,
+    "job_google_link": "https://www.google.com/search?q=jobs&gl=br&hl=pt&udm=8#vhid=vt%3D20/docid%3DRDNKufzZNA5_JmSfAAAAAA%3D%3D&vssid=jobs-detail-viewer",
+    "job_salary": null,
+    "job_salary_string": null,
+    "job_min_salary": null,
+    "job_max_salary": null,
+    "job_salary_period": null,
+    "job_highlights": {},
+    "job_onet_soc": null,
+    "job_onet_job_zone": null,
+    "employer_reviews": null,
+    "job_uid": "RDNKufzZNA5_JmSfAAAAAA=="
+   }
+  ],
+  "cursor": "EowDCswCQUREYldlYTIybWljX2lrY00wa25hNTZmU1pzNnZ1VVJwbUswRHNO...(truncado; o real tem ~800+ caracteres)"
+ }
+}

@@ -1,0 +1,26 @@
+server:
+  port: 8083
+  address: 127.0.0.1
+spring:
+  application:
+    name: upply-opportunities
+upply:
+  jwt:
+    public-key-path: ${JWT_PUBLIC_KEY_PATH:.keys/jwt-public.pem}
+  jsearch:
+    # Sem chave o servico responde 503 {error:"indisponivel"}. A chave vai SO no cabecalho; nunca logar/versionar.
+    api-key: ${JSEARCH_API_KEY:}
+    host: ${JSEARCH_HOST:jsearch.p.rapidapi.com}
+    base-url: https://jsearch.p.rapidapi.com
+    search-path: ${JSEARCH_SEARCH_PATH:/search-v2}
+    connect-timeout: 5s
+    read-timeout: 20s
+    # Plano gratuito pequeno: cache longo, limite por usuario e teto mensal global (em memoria).
+    per-hour: ${OPPORTUNITIES_PER_HOUR:8}
+    per-day: ${OPPORTUNITIES_PER_DAY:10}
+    per-month: ${OPPORTUNITIES_PER_MONTH:40}
+    monthly-cap: ${JSEARCH_MONTHLY_CAP:180}
+    cache-ttl: 12h
+    cache-max: 200
+management:
+  endpoints.web.exposure.include: health

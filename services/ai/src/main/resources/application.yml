@@ -1,0 +1,27 @@
+server:
+  port: 8082
+  address: 127.0.0.1
+spring:
+  application:
+    name: upply-ai
+upply:
+  jwt:
+    public-key-path: ${JWT_PUBLIC_KEY_PATH:.keys/jwt-public.pem}
+  gemini:
+    # Sem chave o servico responde 503 {error:"ia_indisponivel"}. Nunca logar/versionar a chave.
+    api-key: ${GEMINI_API_KEY:}
+    base-url: https://generativelanguage.googleapis.com/v1beta
+    # Padroes verificados em aistudio.google.com/docs/models e /docs/pricing (nov/2026); IDs mudam: sobrescreva por env.
+    text-model: ${GEMINI_TEXT_MODEL:gemini-3.5-flash-lite}
+    tts-model: ${GEMINI_TTS_MODEL:gemini-3.8-flash-tts}
+    tts-voice: ${GEMINI_TTS_VOICE:Kore}
+    connect-timeout: 5s
+    read-timeout: 30s
+    tts-read-timeout: 60s
+    text-per-hour: ${GEMINI_TEXT_PER_HOUR:40}
+    tts-per-hour: ${GEMINI_TTS_PER_HOUR:30}
+    # Guarda GLOBAL (todos os usuarios), janela de um dia UTC; protege a cota da conta no Google.
+    text-per-day: ${GEMINI_TEXT_PER_DAY:1500}
+    tts-per-day: ${GEMINI_TTS_PER_DAY:400}
+management:
+  endpoints.web.exposure.include: health
