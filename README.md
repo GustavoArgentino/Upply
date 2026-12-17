@@ -2,6 +2,8 @@
 
 A Upply ajuda jovens a se preparar para o primeiro emprego (jovem aprendiz, estagio, primeiro emprego): questionario de perfil, curriculo, simulador de entrevista, vagas, aulas de soft skills, assistente de carreira, checklist e glossario. Tudo em portugues do Brasil, com login Google e IA (Gemini) sempre chamada pelo servidor.
 
+**Site no ar: https://upply.app.br**
+
 O site e **temporario** e de baixo trafego. Para desligar tudo de vez, veja [docs/ENCERRAMENTO.md](docs/ENCERRAMENTO.md). Detalhes tecnicos em [docs/ARQUITETURA.md](docs/ARQUITETURA.md).
 
 ## Arquitetura
